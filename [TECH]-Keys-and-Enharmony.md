@@ -54,7 +54,7 @@ Bm: #
 
 ## Enharmonic preferences/conventions during modulation over transposed keys
 
-Currently, when it comes to transposed main keys over songs originally  written for a different key, the following convention over configuration approach is used instead. The general idea is to minimize the amount of accidentals being tracked whenever possible on a given key scale.
+Currently, when it comes to transposed main keys over songs originally  written for a different key, the following convention over configuration approach is used instead.
 
 - It will modulate from the current state's song key to the new key using the same enharmonic preference of the current state's key being modulated from.
    -  ~but only if the new key for the chord is diatonic from the current one. If it isn't modulating to a diatonic key, it will switch to the opposite enharmonic preference instead.~
