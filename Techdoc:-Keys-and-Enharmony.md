@@ -1,0 +1,62 @@
+This document covers some technical conventions with regards to key signatures and transposition for the application.
+
+## Enharmonic preferences for key signatures
+
+### Method to determine enharmonic preference to use for which key signature...
+
+Major:
+----------
+
+```
+C : -
+C#/Db : #/b
+D: #
+D#/Eb: #/b*
+E: #
+F: b
+F#/Gb: #/b
+G: #
+G#/Ab: #/b*
+A: #
+A#/Bb: #/b*
+B: #
+```
+
+- For major keys with root note on black piano keys, simply use matching sharp/flat symbol of key signature for preferred enharmonic.
+- For major keys with root note on white piano keys (no sharps or flat symbols), run a whole step back (2 semitones) from it. If it falls on white key, sharp(#)s is used, but it falls on a black key, flat(b)s are used. (Actually, this means only F key is represented as flat, though C can be considered a theoretical flat preference even though such a key signature has no accidentals)
+- `*` Preferred enharmonic representation when resolved from relative minor.
+
+Minor:
+---------
+
+```
+Cm: b
+C#m/Dbm: #/b
+Dm: b
+D#m/Ebm: #/b
+Em: #
+Fm: b
+F#m/Gbm: #/b
+Gm: b
+G#m/Abm: #/b
+Am: -
+A#m/Bbm: #/b
+Bm: #
+```
+
+- Simply refer to the relative major equivalent's preferred enharmonic representation.
+- Alternatively, for black key minor notes, simply use matching sharp/flat symbol of key signature for preferred enharmonic.
+
+
+## Enharmonic Caveats for song keys
+
+- Currently, there is no enharmonic presentation resolution support for key signatures involving multiple consecutive flats or sharps for chords (it will always bias to the given piano white key if available). 
+   - For numeral chord notations, this feature (not yet available, but on the roadmap) will be added with possibility to view up to triple flat/sharp representations of numeral chord notations. This may result in chord letters with multiple flats or sharps accordingly.
+- Also, other rather edge-case single sharp/flat keys signatures that resolve to a white piano key (eg. Cb, Fb, Cb, E#)  aren't supported at the moment when it comes to displaying the "correct" matching enharmonic symbol in relation to such key signatures.
+
+## Enharmonic preferences/conventions during modulation over transposed keys
+
+Currently, when it comes to transposed main keys over songs originally  written for a different key, the following convention over configuration approach is used instead.
+
+- It will modulate from the current state's song key to the new key using the enharmonic preference of the current state's key being modulated from.
+- However, if it modulates back to the prepared song's main key, it will use the enharmonic preference of the song's main key instead.
