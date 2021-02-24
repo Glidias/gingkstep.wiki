@@ -22,7 +22,7 @@ B: #
 ```
 
 - For major keys with root note on black piano keys, simply use matching sharp/flat symbol of key signature for preferred enharmonic.
-- For major keys with root note on white piano keys (no sharps or flat symbols), run a whole step back (2 semitones) from it. If it falls on white key, sharp(#)s is used, but it falls on a black key, flat(b)s are used. (Actually, this means only F key is represented as flat, though C can be considered a theoretical flat preference even though such a key signature has no accidentals)
+- For major keys with root note on white piano keys (no sharps or flat symbols), run a whole step back (2 semitones) from it. If it falls on white key, sharp(#)s is used, but it falls on a black key, flat(b)s are used. (Actually, this means only F white key uses flats on key signature, though C can be considered a theoretical flat preference even though such a key signature has no accidentals)
 - `*` Preferred enharmonic representation when resolved from relative minor.
 
 ### Minor:
