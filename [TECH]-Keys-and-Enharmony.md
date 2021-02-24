@@ -2,7 +2,7 @@ This document covers some technical conventions with regards to key signatures a
 
 ## Enharmonic preferences for key signatures
 
-Method to determine enharmonic preference to use for which key signature...
+Method to determine enharmonic preference to use for respective key signatures:
 
 ### Major:
 
