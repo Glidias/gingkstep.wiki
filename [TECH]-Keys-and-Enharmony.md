@@ -12,7 +12,7 @@ __________
 
 ## Enharmonic preferences for key signatures
 
-This is the method I came up with to help determine enharmonic preference to use for respective key signatures:
+This is the method I came up with to help determine enharmonic preference  to use for respective key signatures (ie. the symbol sharp/flat to use on a staff):
 
 ### Major:
 
