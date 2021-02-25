@@ -56,6 +56,5 @@ Bm: #
 
 Currently, when it comes to transposed main keys over songs originally  written for a different key, the following convention over configuration approach is used instead.
 
-- It will modulate from the current state's song key to the new key using the same enharmonic preference of the current state's key being modulated from.
-   -  ~but only if the new key for the chord is diatonic from the current one. If it isn't modulating to a diatonic key, it will switch to the opposite enharmonic preference instead.~
-- However, if it modulates back to the prepared song's main key, it will use the enharmonic preference of the song's main key instead.
+- It will modulate from the current state's song key to the new key using the same enharmonic preference of the current state's key being modulated from. However, if the difference in number of accidentals for a given new key signature is greater by a certain tolerance value (currently hardcoded as `1`) in comparison to it's enharmonic key signature preference, it will switch to the enharmonic key signature instead to favor less accidentals. Thus, certain key signatures like Db and C# will not switch because difference in the number of accidentals between them is no greater than `1`.
+- Also, if it modulates back to the prepared song's main key, it will always use the enharmonic preference of the song's main key instead.
