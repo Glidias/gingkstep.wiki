@@ -23,7 +23,7 @@ B: #
 
 - For major keys with root note on black piano keys, simply use matching sharp/flat symbol of key signature for preferred enharmonic.
 - For major keys with root note on white piano keys (no sharps or flat symbols), run a whole step back (2 semitones) from it. If it falls on white key, sharp(#)s is used, but it falls on a black key, flat(b)s are used. (Actually, this means only F white key uses flats on key signature, though C can be considered a theoretical flat preference even though such a key signature has no accidentals)
-- `*` Preferred enharmonic representation when resolved from relative minor.
+- `*` Preferred enharmonic representation when resolved from relative minor white key.
 
 ### Minor:
 
@@ -42,8 +42,8 @@ A#m/Bbm: #/b
 Bm: #
 ```
 
-- Simply refer to the relative major equivalent's preferred enharmonic representation.
-- Alternatively, for black key minor notes, simply use matching sharp/flat symbol of key signature for preferred enharmonic.
+- Simply refer to the relative major equivalent's preferred enharmonic representation particularly for white keys.
+- Alternatively, for black key minor notes, simply use matching sharp/flat symbol of current key signature for preferred enharmonic.
 
 
 ## Enharmonic Caveats for song keys
@@ -58,3 +58,14 @@ Currently, when it comes to transposed main keys over songs originally  written 
 
 - It will modulate from the current state's song key to the new key using the same enharmonic preference of the current state's key being modulated from. However, if the difference in number of accidentals for a given new key signature is greater by a certain tolerance value (currently hardcoded as `1`) in comparison to it's enharmonic key signature preference, it will switch to the enharmonic key signature instead to favor less accidentals. Thus, certain key signatures like Db and C# will not switch because difference in the number of accidentals between them is no greater than `1`.
 - Also, if it modulates back to the prepared song's main key, it will always use the enharmonic preference of the song's main key instead.
+
+
+### Differences in enharmonic representations (number of flats - number of sharps)
+
+```
+C#/Db : -1
+D#/Eb: -7
+F#/Gb: 0
+G#/Ab: -4
+A#/Bb: -8
+````
