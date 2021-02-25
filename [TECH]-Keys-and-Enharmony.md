@@ -46,7 +46,7 @@ Bm: #
 - Alternatively, for black key minor notes, simply use matching sharp/flat symbol of current key signature for preferred enharmonic.
 
 
-## Enharmonic Caveats for song keys
+## Enharmonic Caveats for song chord notes and keys
 
 - Currently, there is no enharmonic presentation resolution support for key signatures involving multiple consecutive flats or sharps for chords (it will always bias to the given piano white key if available). 
    - For numeral chord notations, this feature (not yet available, but on the roadmap) will be added with possibility to view up to triple flat/sharp representations of numeral chord notations. This may result in chord letters with multiple flats or sharps accordingly.
