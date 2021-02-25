@@ -69,3 +69,7 @@ F#/Gb: 0
 G#/Ab: -4
 A#/Bb: -8
 ````
+
+## Enharmonic symbol preferences for notes
+
+For roman/numeral notation chords, the enharmonic symbol preference of it is used instead . (eg. `bV` for preferred flat, `#4` for preferred sharp). For the convention of note letters in relation to a given key signature, diatonic notes follows the key signature's preferred enharmonic, but non-diatonic notes run enharmonic symbols opposite of that (eg. a key signature of F major will use G# for it's minor 3rd, or like a key signature of C# will use . This is to minimize the chance of extra similar looking accidentals on a key signature on a given staff and increase the chance of producing natural cancelled accidentals on the staff. If you wish to assert specific contextual enharmonic preferences to certain chords, you must represent such non-diatonic note chords by numbers instead and use the appropriate single flat or sharp symbol to denote the preferred enharmonic as such.
