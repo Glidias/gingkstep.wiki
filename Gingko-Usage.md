@@ -4,14 +4,14 @@ GingkoApp is a separate 3rd-party account service to manage documents (not manag
 
 ## Publishing
 
-To start learning, refer to the following sample : https://gingkoapp.com/yldqss (fork your own copy with the "Copy" button above).
+To start learning, refer to the following sample : https://gingkoapp.com/yldqss (fork your own copy with the "Copy" button above). ![image](https://user-images.githubusercontent.com/190195/109257269-c2fd2500-7832-11eb-88ba-692b7f77e6da.png)
 
 To publish a tree id that can be loaded by Gingkstep application:
 
 ![image](https://user-images.githubusercontent.com/190195/109256976-25a1f100-7832-11eb-9fa9-9fd2231415a1.png)
 
 
-Type in the tree id in the "Open Tree" box and click on Load to load it up!
+Type in the tree id in the "Open Tree" box and click on "Load" to load it up!
 
 ![image](https://user-images.githubusercontent.com/190195/109257171-87faf180-7832-11eb-8b7f-72a5c61a643c.png)
 
