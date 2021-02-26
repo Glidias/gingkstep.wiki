@@ -140,7 +140,7 @@ Example Ultimate Guitar (enclosed):
 
 Example Regular Chord sheet (enclosed):
 
-     ```ug-join
+     ```join
     A           G
     paragraph 1 goes here atwatawtaw
         Em6/D
