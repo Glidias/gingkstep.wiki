@@ -4,7 +4,7 @@ Gingkstep (https://gingkstep.herokuapp.com/) is a simple working proof of concep
 
 Viewing/Hosting: https://github.com/Glidias/gingkstep/wiki/Gingkstep-Usage
 
-Currently, your content/songs are compiled and prepared on a separate 3rd party website service called gingkoapp.com (currently not maintained by me) to store them as card-like documents. Each card (or each paragraph in a song's card) may split into individual song slides via some syntax writing conventions as presented in this link:
+Currently, your content/songs are compiled and prepared on a separate 3rd party website service called gingkoapp.com (currently not maintained by me) to store them as card-like documents. Each card (or each paragraph in a song's card) may split into individual song slides via syntax writing conventions as presented in this link:
 
 Authoring: https://github.com/Glidias/gingkstep/wiki/Gingko-Usage
 
