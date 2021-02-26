@@ -16,7 +16,7 @@ ___________________
 - Transposition, and capo key changes of displayed chords at both runtime (locally) or done beforehand at prep-time to be loaded.
 - Locally toggle display chords/ lyrics+chords only.
 - Current chord notation formats supported for processing and display are: Letter, Roman, and Nashville based chords. (eg. Major: `Bb`, `bVII`, `b7`,  or Minor: `Bbm`, `bvii`, `b7m` ). As far as notation is concerned, these can be mixed and matched within the same song with no restrictions.
-   - [ ] (note: multiple (double/triple) flats/sharps not supported at the moment!).
+   - [ ] (note: multiple (double/triple) flats/sharps not supported at the moment!). See link https://github.com/Glidias/gingkstep/wiki/%5BTECH%5D-Keys-and-Enharmony#current-limitations for more information.
 - Modulation (key changes) within the same song.
 - [ ] To be done: Default hot-key setups for slide navigations to support link-up to foot pedals with keyboard bindings.
 
