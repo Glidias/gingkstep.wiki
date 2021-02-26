@@ -109,7 +109,7 @@ By default, the Gingkstep parser will split each song paragraph into individual 
 Example Chord Pro (open):
 
      ```join
-     {key: D}
+    {key: D}
     {capo: 2}
     paragraph 1 goes here atwatawtaw
 
@@ -118,7 +118,7 @@ Example Chord Pro (open):
 Example Chord Pro (enclosed):
 
      ```cp-join
-     {key: D}
+    {key: D}
     {capo: 2}
     paragraph 1 goes here atwatawtaw
  
