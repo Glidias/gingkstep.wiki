@@ -28,7 +28,7 @@ Currently (at the moment), the Gingkstep parser only support processing 2 levels
 
 To determine whether a Gingko card is a song (that has lyrics and potentially chords), the first child card (in the 2nd column) for each song respectively must have textual content written in a certain way to identify it as a song to be parsed via a song parser. Any subsequent sibling cards after the first child will be assumed to use the same parser so you only need to identify the first child card with the associated parser. This typically involves using the backtick character 3 times on the first line (and potentially last line) of the card text to identify a song to be parsed.  (Note: backtick character is the `~` tilde key typically found to the left of the number row key `1` on the keyboard)
 
-#### Regular chord sheets (enclosed fixed-width preview)
+#### Regular chord sheets (closed fixed-width preview)
 
     ```
            Am         C/G        F          C
@@ -37,7 +37,7 @@ To determine whether a Gingko card is a song (that has lyrics and potentially ch
     Whisper words of wisdom, let it be
     ```
 
-#### Ultimate Guitar chord sheets (enclosed fixed-width preview)
+#### Ultimate Guitar chord sheets (closed fixed-width preview)
 
     ```ug
     [Chorus]
@@ -45,9 +45,9 @@ To determine whether a Gingko card is a song (that has lyrics and potentially ch
     Let it be, let it be, let it be, let it be
     C                G              F  C/E Dm C
     Whisper words of wisdom, let it be
+    ```
 
-
-#### Chord pro format (enclosed fixed-width preview)
+#### Chord pro format (closed fixed-width preview)
 
     ```cp
     {title: Let it be}
@@ -61,7 +61,7 @@ To determine whether a Gingko card is a song (that has lyrics and potentially ch
     ````
 
 
-#### ChordPro format (alternative format: open non-fixed-width preview)
+#### ChordPro format (alternative format: unclosed non-fixed-width preview)
 
     ```
     {title: Let it be}
