@@ -14,6 +14,6 @@ Click Load to attempt to load a tree and view slides in the Slides Overview scre
 
 `Click on a slide card` to navigate straight to it and make it the "active' slide. `Left/right keys`/`Swipe left/right` to consider selection of songs by browsing to them. `Up/down keys`/`Swipe up/down` to navigate up/down slide cards within the same song slide to activate them, or use the `down` key-ward motion to activate into a given song currently being browsed upon for consideration into it's first header slide.
 
-The below button will return back the screen view to the currently "active" slide.
+The below button will return back the screen view to the currently "active" slide. Or use the `up` key-ward motion to do this.
 ![image](https://user-images.githubusercontent.com/190195/109266882-9e5d7900-7843-11eb-8085-c717f10d07ba.png)
 
