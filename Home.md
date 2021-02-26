@@ -22,7 +22,9 @@ ___________________
 
 # Phase 2 Roadmap (future considerations)
 
-- Customizable hot-keys bindings for slide navigations saved to device local storage
+General approach beyond Phase 1 is to avoid a single monolithic application with feature-creep, but to have separate modules (beyond Gingkstep's slideshow viewing utility) served online for any extra features/functions.
+
+- Customizable hot-keys bindings for Slide Overview/Slideshow slide navigations saved to device local storage
 - Inhouse card/slide song editor
 - Printable format viewer
 - Markato format 
