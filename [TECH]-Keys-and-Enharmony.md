@@ -5,8 +5,8 @@ This document covers some technical conventions with regards to key signatures a
 ## Enharmonic Caveats for song chord notes and keys
 
 - Currently, there is no enharmonic presentation resolution support for key signatures involving multiple consecutive flats or sharps for chords (it will always bias to the given piano white key if available). 
-   - For numeral chord notations, this feature (not yet available, but on the roadmap for phase 2) will be added with possibility to view up to triple flat/sharp representations of numeral chord notations. This may result in chord letters with multiple flats or sharps accordingly.
-- Also, other rather edge-case single sharp/flat keys signatures that resolve to a white piano key (eg. Cb, Fb, Cb, E#)  aren't well supported at the moment when it comes to displaying the "correct" matching enharmonic symbol in relation to such key signatures. Instead, the plain white key letter note is  always displayed instead.
+   - For numeral chord notations, this feature (not yet available, but on the roadmap before phase 2) will be added with possibility to view up to triple flat/sharp representations of numeral chord notations. This may result in chord letters with multiple flats or sharps accordingly.
+- Also, other rather edge-case single sharp/flat keys signatures that resolve to a white piano key (eg. Cb, Fb, Cb, E#)  aren't well supported at the moment when it comes to displaying the "correct" matching enharmonic symbol in relation to such key signatures. Instead, the plain white key letter note is  always displayed instead. This issue will be considered for phase 2.
 
 __________
 
