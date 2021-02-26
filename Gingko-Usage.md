@@ -145,7 +145,7 @@ Example Regular Chord sheet (enclosed):
 
 ## Can Gingko/Gingkstep be used to store general slide information (ie. non-songs?)
 
-Yes, this should be possible. Just avoid use the syntax conventions associated with identifying songs so it won't get parsed by the associated song parsers.
+Yes, this *should* be possible. Just avoid use the syntax conventions associated with identifying songs so it won't get parsed by the associated song parsers.
 
 
 # More links on GingkoApp.
