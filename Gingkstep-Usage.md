@@ -29,8 +29,9 @@ To host a session, click on `Host Session`. A session pin can be provided. You a
 
  `Left/right keys`/`Swipe left/right` to navigate to next/previous slides.
 
+___________________
 
-## Sharing song library links
+# Sharing song library links
 
 As of now, the approach isn't too elegant...
 
