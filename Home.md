@@ -20,7 +20,7 @@ ___________________
 - Modulation (key changes) within the same song.
 - [ ] To be done: Default hot-key setups for slide navigations to support link-up to foot pedals with keyboard bindings.
 
-# Phase 1.5 Roadmap
+## Phase 1.5 Roadmap
 
 - Gingkstep: Better UX smooth scrolling options beyond stepping.
 
