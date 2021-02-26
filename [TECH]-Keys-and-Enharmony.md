@@ -5,8 +5,10 @@ This document covers some technical conventions with regards to key signatures a
 ## Enharmonic Caveats for song chord notes and keys
 
 - Currently, there is no enharmonic presentation resolution support for key signatures involving multiple consecutive flats or sharps for chords (it will always bias to the given piano white key if available). Again, this is unlikely to be supported in the future as practically hardly anyone does this.
-- For numeral chord notations, this feature (not yet available, but on the roadmap before phase 2) will be added with possibility to support up to (max) triple flat/sharp representations of numeral chord notations. This may result in chord letters with multiple flats or sharps accordingly due to double/triple flats/sharps being used to represent certain notes/chords.
-- Also, other rather edge-case single sharp/flat keys signatures that resolve to a white piano key (eg. Cb, Fb, Cb, E#)  aren't well supported at the moment when it comes to displaying the "correct" matching enharmonic symbol in relation to such key signatures/notes. Instead, the plain white key letter note is always displayed instead. This issue will be considered for phase 2  and may be considered under a completely different module and codebase.
+- For numeral chord notations, this feature (not yet available, but on the roadmap before phase 2) will be added with possibility to support up to (max) triple flat/sharp representations of numeral chord notations. 
+   - For phase 1, the displayed chord/note letters will still use the resolved white keys whenever available however and not represent them as consecutively shown sharps.
+   - This may optionally  (for phase 2 consideration only)  (according to user device preference) result in chord letters with multiple flats or sharps accordingly due to double/triple flats/sharps being used to represent certain notes/chords. But again, how can this be a global setting or something to only decide to show/notate on a specific chord by chord basis?
+- Likewise, other rather edge-case single sharp/flat keys signatures that resolve to a white piano key (eg. Cb, Fb, Cb, E#)  aren't well supported at the moment when it comes to displaying the "correct" matching enharmonic symbol in relation to such key signatures/notes. Instead, the plain white key letter note is always displayed instead. This issue will be considered for phase 2  and may be considered under a completely different module and codebase.
 
 __________
 
