@@ -1,4 +1,4 @@
-This document covers some technical conventions with regards to key signatures and transposition for the Gingkstep application.
+This document covers some technical conventions with regards to key signatures and transposition for the Gingkstep application. 
 
 # Current Limitations:
 
