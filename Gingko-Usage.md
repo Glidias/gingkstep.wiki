@@ -14,35 +14,50 @@ Currently (at the moment), the Gingkstep parser only support processing 2 levels
 
 To determine whether a Gingko card is a song (that has lyrics and potentially chords), the first child card (in the 2nd column) must have textual content written in a certain way to identify it as a song to be parsed via a song parser. Any subsequent sibling cards after the first child will be assumed to use the same parser so you only need to identify the first child card with the associated parser. This typically involves using the backtick character 3 times on the first line (and potentially last line) of the card text to identify a song to be parsed.  (Note: backtick character is the `~` tilde key typically found to the left of the number row key `1` on the keyboard)
 
-
-Regular chord sheet parser  (fixed-width preview)
+#### Regular chord sheets (fixed-width preview)
 
     ```
-    song lyrics and chords goes here
+           Am         C/G        F          C
+    Let it be, let it be, let it be, let it be
+    C                G              F  C/E Dm C
+    Whisper words of wisdom, let it be
     ```
 
-Ultimate Guitar chord sheet parser  (fixed-width preview)
+#### Ultimate Guitar chord sheets (fixed-width preview)
 
     ```ug
-    song lyrics and chords goes here
-    ```
+    [Chorus]
+           Am         C/G        F          C
+    Let it be, let it be, let it be, let it be
+    C                G              F  C/E Dm C
+    Whisper words of wisdom, let it be
 
-Chord Pro format parser (fixed-width preview)
 
-    ```cp
-    song lyrics and/or chords goes here
-    ```
-
-Chord pro (alternative format: non-fixed width preview)
+#### Chord pro format (fixed-width preview)
 
     ```
-    song lyrics and/or chords goes here
+    {title: Let it be}
+    {subtitle: ChordSheetJS example version}
+
+    {comment: Chorus}
+
+    Let it [Am]be, let it [C/G]be, let it [F]be, let it [C]be
+    [C]Whisper words of [G]wisdom, let it [F]be [C/E] [Dm] [C]
+    ````
 
 
+#### Chord pro format (alternative format: non-fixed-width preview)
 
-Chord pro format is typically the main way to identify songs and add further
+    ```
+    {title: Let it be}
+    {subtitle: ChordSheetJS example version}
 
-## Example lyric formatting for Song parsers
+    {comment: Chorus}
+
+    Let it [Am]be, let it [C/G]be, let it [F]be, let it [C]be
+    [C]Whisper words of [G]wisdom, let it [F]be [C/E] [Dm] [C]
+
+
 
 ## Can Gingko/Gingkstep be used to store general slide information (ie. non-songs?
 
