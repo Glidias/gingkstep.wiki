@@ -27,7 +27,7 @@ The below button will return back the screen view to the currently "active" slid
 
 Options here are pretty self explanatory. Toggle `Show Chords?` to view any available chords and any local (client-side-only) transposition/capo options. You can locally transpose chord notations to a different key and it won't affect other users in a given hosted session. As of now, usage of capo: `Use Capo?` is a global setting to apply to all songs and you may check it on if you wish to. But different songs can be transposed locally to a different key of your choosing.
 
-To host a session, click on `Host Session`. A session pin can be provided. You are now the host. Session can be joined in via the `Join Room` field in the start screen.  Whenever the host activates a given slide step, other devices connected on the same session via `Join Room` will also to switch slides along with the host.
+To host a session, click on `Host Session`. A session pin can be provided. You are now the host. Session can be joined in via the `Join Room` field in the start screen using the session pin.  Whenever the host activates a given slide step, other devices connected on the same session via `Join Room` will also to switch slides along with the host.
 
 ## Full screen Slideshow
 
