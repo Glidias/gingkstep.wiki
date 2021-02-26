@@ -30,4 +30,4 @@ ___________________
    - https://github.com/jsrmath/markato
    - Frankly, this is a very dated but someonewhat underrated format but serve as quite a readable/useful form of lyric/chord notation. (particularly with syntax support for defining alternative chord variations).
    - To be exportable to Chord pro or other (Plain text) formats.
-- Instrument-specific chord charts?
+- Instrument-specific chord charts diagrams?
