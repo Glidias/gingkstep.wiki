@@ -98,10 +98,6 @@ Example: Penny Lane song which is written in multiple cards that supports modula
 
 ![image](https://user-images.githubusercontent.com/190195/109255547-2be29e00-782f-11eb-94d7-baaf42e4644e.png)
 
-## Can Gingko/Gingkstep be used to store general slide information (ie. non-songs?
-
-Yes, this should be possible. Just avoid use the syntax conventions associated with identifying songs so it won't get parsed by the associated song parsers.
-
 ## Extra parser parameters for song parsers
 
 ### `join` into single slide
@@ -146,6 +142,11 @@ Example Regular Chord sheet (enclosed):
         Em6/D
     paragraph 2 goes here awatiwtj awtawtw a
     ```
+
+## Can Gingko/Gingkstep be used to store general slide information (ie. non-songs?
+
+Yes, this should be possible. Just avoid use the syntax conventions associated with identifying songs so it won't get parsed by the associated song parsers.
+
 
 # More links on GingkoApp.
 
