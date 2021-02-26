@@ -1,4 +1,4 @@
-Gingkstep is a simple working proof of concept website/ potential app-suite meant to deliver content of information or songs with lyrics/chords split up into individual slides that can be connected via Kahoot!-like sessions (joining via a simple Session ID Pin on web browser) to quickly synchronize slide presentation viewing across devices. 
+Gingkstep (https://gingkstep.herokuapp.com/) is a simple working proof of concept website/ potential app-suite meant to deliver content of information or songs with lyrics/chords split up into individual slides that can be connected via Kahoot!-like sessions (joining via a simple Session ID Pin on web browser) to quickly synchronize slide presentation viewing across devices. 
 
 ### How to links:
 
