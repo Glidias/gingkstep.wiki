@@ -14,7 +14,7 @@ Currently (at the moment), the Gingkstep parser only support processing 2 levels
 
 To determine whether a Gingko card is a song (that has lyrics and potentially chords), the first child card (in the 2nd column) must have textual content written in a certain way to identify it as a song to be parsed via a song parser. Any subsequent sibling cards after the first child will be assumed to use the same parser so you only need to identify the first child card with the associated parser. This typically involves using the backtick character 3 times on the first line (and potentially last line) of the card text to identify a song to be parsed.  (Note: backtick character is the `~` tilde key typically found to the left of the number row key `1` on the keyboard)
 
-#### Regular chord sheets (fixed-width preview)
+#### Regular chord sheets (enclosed fixed-width preview)
 
     ```
            Am         C/G        F          C
@@ -23,7 +23,7 @@ To determine whether a Gingko card is a song (that has lyrics and potentially ch
     Whisper words of wisdom, let it be
     ```
 
-#### Ultimate Guitar chord sheets (fixed-width preview)
+#### Ultimate Guitar chord sheets (enclosed fixed-width preview)
 
     ```ug
     [Chorus]
@@ -33,11 +33,12 @@ To determine whether a Gingko card is a song (that has lyrics and potentially ch
     Whisper words of wisdom, let it be
 
 
-#### Chord pro format (fixed-width preview)
+#### Chord pro format (enclosed fixed-width preview)
 
-    ```
+    ```cp
     {title: Let it be}
     {subtitle: ChordSheetJS example version}
+    {key: C}
 
     {comment: Chorus}
 
@@ -46,18 +47,41 @@ To determine whether a Gingko card is a song (that has lyrics and potentially ch
     ````
 
 
-#### Chord pro format (alternative format: non-fixed-width preview)
+#### ChordPro format (alternative format: open non-fixed-width preview)
 
     ```
     {title: Let it be}
     {subtitle: ChordSheetJS example version}
+    {key: C}
 
     {comment: Chorus}
 
     Let it [Am]be, let it [C/G]be, let it [F]be, let it [C]be
     [C]Whisper words of [G]wisdom, let it [F]be [C/E] [Dm] [C]
 
+Currently, ChordPro is the recommended format to use, especially for songs that don't have chords (ie. you only want lyrics). It is also used as the default parser for Gingko root cards (on the first column) for enclosing triple backticks zones, when it comes to determining extra parent metadata information to overwrite an song's existing metadata. 
 
+## Header information for songs
+
+As stated, you can define (at first column root cards) custom key signatures and custom capo directives based on ChordPro format, or extra metadata to overwrite the song's existing metadata or account for missing metadata in certain songs due to the nature of the format of the song lyrics being written with. These are identified as Chordpro body of texts containing ONLY metadata (no comments, no chords, no lyrics).
+
+Example 1: you to prepare your own preferred custom Key signature (which you can use to direct Ginkstep to automatically prepare a default transposed version of a song written in a given key to your own default preferred key) for a given session. (Transpose to `Eb` as default key over a song written in key of `B`)
+
+![image](https://user-images.githubusercontent.com/190195/109254168-6eef4200-782c-11eb-8184-bb47a48059df.png)
+
+
+Example 2: You can remove the `X` on the key to define a `{key:` metadata information that will overwrite the song's existing key and resultantly prepare a transposed version of the song from `Em` to `Cm` instead. The last key definition (`Em`) is to signify the actual written key of the song since non-ChordPro formats don't have any official syntax to define song Key metadata.
+
+![image](https://user-images.githubusercontent.com/190195/109254894-e8d3fb00-782d-11eb-8e4d-f29f56591574.png)
+
+As with both examples above, *after* defining metadata-only content, additional ChordPro bodies of texts can be used for defining custom (lyricless) intros and such  for root header slides during the slideshow. The song key for such intro body of texts can be written in a key different from the song's main key itself, but by default will use the song's defined prepared key.
+
+### Modulation and Capo changes
+
+Within the given body of the song itself (2nd column), with ChordPro format, (or any format that has syntax that allows for defining `key`/`capo` metadata), you can define changes in key signature and capo (mid-song) by creating separate cards within the song to contain different metadata.
+
+Example: Penny Lane song which is written in a format that modulates back and forth full-step between B and A key signature. Gingkstep also supports modulating between major vs minor key signatures (or also enharmonic key signatures).
+![image](https://user-images.githubusercontent.com/190195/109255547-2be29e00-782f-11eb-94d7-baaf42e4644e.png)
 
 ## Can Gingko/Gingkstep be used to store general slide information (ie. non-songs?
 
