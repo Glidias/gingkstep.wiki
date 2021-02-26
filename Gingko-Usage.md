@@ -153,3 +153,9 @@ Yes, this *should* be possible. Just avoid use the syntax conventions associated
 
 Usage video:
 https://www.youtube.com/watch?v=njlfbpo_ebY&feature=emb_title
+
+# More links on ChordPro implementation and API
+
+Not all features in Chordpro might be supported. Currently, there might be issues with the parser in certain cases. Be sure to check the below link on what is known to be supported.
+
+https://github.com/Glidias/chordsheetjs#supported-chordpro-directives
