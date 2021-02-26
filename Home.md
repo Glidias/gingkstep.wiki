@@ -10,7 +10,7 @@ Authoring: https://github.com/Glidias/gingkstep/wiki/Gingko-Usage
 
 ___________________
 
-# Features (Phase 1):
+# Current Features (Phase 1):
 
 - Song lyric-chord formats of ChordPro, Ultimate Guitar and Plain text.
 - Transposition, and capo key changes of displayed chords at both runtime (locally) or done beforehand at prep-time to be loaded.
