@@ -1,6 +1,6 @@
 ## Syntax conventions
 
-GingkoApp is a seperate 3rd party service to manage documents (not managed by me). Currently, this is an interim solution at the moment and the intention is to develop a similar program later on with built-in song previewing functions and user account storage. It's using a rather old legacy version of the application that is no longer maintained (and may have some small leftover bugs) but has the current capability to publicly publish a given URL, which can be read by my Gingkstep application to open a "tree" of documents in which the songs can be processed and loaded.
+GingkoApp is a separate 3rd party service to manage documents (not managed by me). Currently, this is an interim solution at the moment and the intention is to develop a similar program later on with built-in song previewing functions and user account storage. It's using a rather old legacy version of the application that is no longer maintained (and may have some small leftover bugs) but has the current capability to publicly publish a given URL, which can be read by my Gingkstep application to open a "tree" of documents in which the songs can be processed and loaded.
 
 Below is the screenshot on how to arrange your songs or slideshow content.
 
