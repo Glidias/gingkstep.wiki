@@ -1,3 +1,5 @@
-Gingkstep is a simple working proof of concept website/ potential-app meant to deliver content of information or songs with lyrics/chords split up into individual slides that can be easily connected via Kahoot!-like sessions (joining via a simple Session ID Pin) to synchronize slide presentation viewing across devices. Usage link: https://github.com/Glidias/gingkstep/wiki/Gingkstep-Usage
+Gingkstep is a simple working proof of concept website/ potential-app meant to deliver content of information or songs with lyrics/chords split up into individual slides that can be easily connected via Kahoot!-like sessions (joining via a simple Session ID Pin) to synchronize slide presentation viewing across devices. 
+https://github.com/Glidias/gingkstep/wiki/Gingkstep-Usage
 
-Currently, your content/songs are compiled and prepared on a separate 3rd party website service called gingkoapp.com (currently not maintained by me) to store them as card-like documents. Each card (or each paragraph in a song's card) may split into individual song slides via some syntax writing conventions as presented in this link: https://github.com/Glidias/gingkstep/wiki/Gingko-Usage
+Currently, your content/songs are compiled and prepared on a separate 3rd party website service called gingkoapp.com (currently not maintained by me) to store them as card-like documents. Each card (or each paragraph in a song's card) may split into individual song slides via some syntax writing conventions as presented in this link:
+https://github.com/Glidias/gingkstep/wiki/Gingko-Usage
