@@ -100,6 +100,8 @@ Example: Penny Lane song which is written in multiple cards that supports modula
 
 ## Extra parser parameters for song parsers
 
+Parameters are split by hyphen characters (ie. minus `-` ) to signify different parameters beyond the first parameter (which is always used to indicate a particular song parser, if any).
+
 ### `join` into single slide
 
 By default, the Gingkstep parser will split each song paragraph into individual slides for the slideshow. However, if you need multiple paragraphs within the same card still remain within the same slide, you can add a `join`/`-join` parameter to the given parser directive.
@@ -146,7 +148,6 @@ Example Regular Chord sheet (enclosed):
 ## Can Gingko/Gingkstep be used to store general slide information (ie. non-songs?)
 
 Yes, this *should* be possible. Just avoid use the syntax conventions associated with identifying songs so it won't get parsed by the associated song parsers.
-
 
 # More links on GingkoApp.
 
