@@ -8,7 +8,24 @@ Currently, your content/songs are compiled and prepared on a separate 3rd party 
 
 https://github.com/Glidias/gingkstep/wiki/Gingko-Usage
 
-
 ___________________
 
-Features:
+# Features:
+
+- Song lyric-chord formats of ChordPro, Ultimate Guitar and Plain text.
+- Transposition, and capo key changes of displayed chords at both runtime (locally) or done beforehand at prep-time to be loaded.
+- Locally toggle display chords/ lyrics+chords only.
+- Current chord notation formats supported for processing and display are: Letter, Roman, and Nashville based chords. (eg. Major: `Bb`, `bVII`, `b7`,  or Minor: `Bbm`, `bvii`, `b7m` ). As far as notation is concerned, these can be mixed and matched within the same song with no restrictions.
+   - [ ] (note: multiple double/triple flats/sharps not supported at the moment!).
+- Modulation (key changes) within the same song.
+- [ ] TO be done: Default hot-key setups for slide navigations and potential link-up to foot pedals.
+
+# Phase 2 Roadmap (future considerations)
+
+- Customisable hot-keys for slide navigations
+- Inhouse card/slide song editor
+- Printable format viewer
+- Markato format (https://julianrosenblum.medium.com/markato-what-online-chord-charts-should-be-a431cb246057).
+   - Frankly, this is quite a dated but underrated format but can be quite a good form of notation. (particularly with syntax support for defining alternative chord variations).
+   - To be exportable to Chord pro or other (Plain text) formats.
+- Instrument-specific chord charts?
