@@ -1,6 +1,20 @@
 ## About GingkoApp
 
-GingkoApp is a separate 3rd-party service to manage documents (not managed by me). Currently, this is an interim solution at the moment and the intention is to develop a similar program later on with built-in song previewing functions and user account storage. It's using a rather old legacy version of the application that is no longer maintained (and may have some small leftover bugs) but has the current capability to publicly publish a given URL, which can be read by the Gingkstep application to open a "tree" of documents in which the songs can be processed and loaded is being used.
+GingkoApp is a separate 3rd-party account service to manage documents (not managed by me). Currently, this is an interim solution at the moment and the intention is to develop a similar program later on with built-in song previewing functions and user account storage. It's using a rather old legacy version of the application that is no longer maintained (and may have some small leftover bugs) but has the current capability to publicly quickly publish a given URL, which can be read by the Gingkstep application to open a "tree" of documents in which the songs can be processed and loaded is being used.
+
+## Publishing
+
+To start learning, refer to the following sample : https://gingkoapp.com/yldqss (fork your own copy with the "Copy" button above).
+
+To publish a tree id that can be loaded by Gingkstep application:
+
+![image](https://user-images.githubusercontent.com/190195/109256976-25a1f100-7832-11eb-9fa9-9fd2231415a1.png)
+
+
+Type in the tree id in the "Open Tree" box and click on Load to load it up!
+
+![image](https://user-images.githubusercontent.com/190195/109257171-87faf180-7832-11eb-8b7f-72a5c61a643c.png)
+
 
 ## Syntax conventions
 
