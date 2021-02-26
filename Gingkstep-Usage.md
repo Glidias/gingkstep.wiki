@@ -8,6 +8,10 @@ Click Load to attempt to load a Gingko tree and view slides in the Slides Overvi
 
 As of now , to return back to the start screen, you have to manually refresh the browser which will disconnect any currently active session.
 
+_____________
+
+You can toggle between Slides Overview Screen and full screen Slideshow by clicking on an invisible button on the top right hand corner of the screen.
+
 ## Slides Overview Screen
 
 ![image](https://user-images.githubusercontent.com/190195/109265476-96043e80-7841-11eb-98db-bf6eb0d440f3.png)
