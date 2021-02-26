@@ -76,11 +76,12 @@ Example 2: You can remove the `X` on the key to define a `{key:` metadata inform
 
 As with both examples above, *after* defining metadata-only content, additional ChordPro bodies of texts can be used for defining custom (lyricless) intros and such  for root header slides during the slideshow. The song key for such intro body of texts can be written in a key different from the song's main key itself, but by default will use the song's defined prepared key.
 
-### Modulation and Capo changes
+## Modulation and Capo changes
 
 Within the given body of the song itself (2nd column), with ChordPro format, (or any format that has syntax that allows for defining `key`/`capo` metadata), you can define changes in key signature and capo (mid-song) by creating separate cards within the song to contain different metadata.
 
-Example: Penny Lane song which is written in a format that modulates back and forth full-step between B and A key signature. Gingkstep also supports modulating between major vs minor key signatures (or also enharmonic key signatures).
+Example: Penny Lane song which is written in multiple cards that supports modulating back and forth between the `B` and `A` key signatures. Gingkstep also supports modulating between major vs minor key signatures (or also enharmonic key signatures).
+
 ![image](https://user-images.githubusercontent.com/190195/109255547-2be29e00-782f-11eb-94d7-baaf42e4644e.png)
 
 ## Can Gingko/Gingkstep be used to store general slide information (ie. non-songs?
@@ -88,6 +89,49 @@ Example: Penny Lane song which is written in a format that modulates back and fo
 Yes, this should be possible. Just avoid use the syntax conventions associated with identifying songs so it won't get parsed by the associated song parsers.
 
 ## Extra parser parameters for song parsers
+
+### `join` into single slide
+
+By default, the Gingkstep parser will split each song paragraph into individual slides for the slideshow. However, if you need multiple paragraphs within the same card still remain within the same slide, you can add a `join`/`-join` parameter to the given parser directive.
+
+Example Chord Pro (open):
+
+     ```join
+     {key: D}
+    {capo: 2}
+    paragraph 1 goes here atwatawtaw
+
+    paragraph 2 goes here awatiwtj awtawtw a
+
+Example Chord Pro (enclosed):
+
+     ```cp-join
+     {key: D}
+    {capo: 2}
+    paragraph 1 goes here atwatawtaw
+ 
+    paragraph 2 goes here awatiwtj awtawtw a
+    ```
+
+Example Ultimate Guitar (enclosed):
+
+     ```ug-join
+    [Verse 1]
+    A           G
+    paragraph 1 goes here atwatawtaw
+    
+        Em6/D
+    paragraph 2 goes here awatiwtj awtawtw a
+    ```
+
+Example Regular Chord sheet (enclosed):
+
+     ```ug-join
+    A           G
+    paragraph 1 goes here atwatawtaw
+        Em6/D
+    paragraph 2 goes here awatiwtj awtawtw a
+    ```
 
 # More links on GingkoApp.
 
