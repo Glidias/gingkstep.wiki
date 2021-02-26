@@ -25,7 +25,9 @@ ___________________
 - Customisable hot-keys for slide navigations
 - Inhouse card/slide song editor
 - Printable format viewer
-- Markato format (https://julianrosenblum.medium.com/markato-what-online-chord-charts-should-be-a431cb246057).
-   - Frankly, this is quite a dated but underrated format but can be quite a good form of notation. (particularly with syntax support for defining alternative chord variations).
+- Markato format 
+   - Blog post: (https://julianrosenblum.medium.com/markato-what-online-chord-charts-should-be-a431cb246057).
+   - https://github.com/jsrmath/markato
+   - Frankly, this is a very dated but someonewhat underrated format but serve as quite a readable/useful form of lyric/chord notation. (particularly with syntax support for defining alternative chord variations).
    - To be exportable to Chord pro or other (Plain text) formats.
 - Instrument-specific chord charts?
