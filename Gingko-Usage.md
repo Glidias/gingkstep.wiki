@@ -22,7 +22,7 @@ Below is the screenshot on how to arrange your songs or slideshow content.
 
 ![image](https://user-images.githubusercontent.com/190195/109251079-d05fe280-7825-11eb-8777-d3d9714f011e.png)
 
-Currently (at the moment), the Gingkstep parser only support processing 2 levels deep worth of content (no deeper). So, the root level cards (first column) consist of each song of the song list, and the secondary level under root (second column) consist of the child lyrics slides under each song. 
+Currently (at the moment), the Gingkstep parser only support processing 2 levels deep worth of content (no deeper). So, the root level cards (first column) consist of each song of the song list, and the secondary level under root (second column) consist of the child lyrics slides under each song. Any empty cards are skipped/ignored.
 
 ## Determine songs
 
