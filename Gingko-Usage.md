@@ -158,6 +158,6 @@ https://www.youtube.com/watch?v=njlfbpo_ebY&feature=emb_title
 
 Not all features in Chordpro might be supported. Currently, there might be issues with the parser in certain cases. Be sure to check the below link on what is known to be supported.
 
-https://github.com/Glidias/chordsheetjs#supported-chordpro-directives
+https://github.com/martijnversluis/ChordSheetJS#supported-chordpro-directives
 
 As of now not all Metadata (beyond Copyright, Artist,Original Key, etc.) is shown in song footer for Gingkstep. This is subjected to change.
