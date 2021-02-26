@@ -26,7 +26,7 @@ Currently (at the moment), the Gingkstep parser only support processing 2 levels
 
 ## Determine songs
 
-To determine whether a Gingko card is a song (that has lyrics and potentially chords), the first child card (in the 2nd column) must have textual content written in a certain way to identify it as a song to be parsed via a song parser. Any subsequent sibling cards after the first child will be assumed to use the same parser so you only need to identify the first child card with the associated parser. This typically involves using the backtick character 3 times on the first line (and potentially last line) of the card text to identify a song to be parsed.  (Note: backtick character is the `~` tilde key typically found to the left of the number row key `1` on the keyboard)
+To determine whether a Gingko card is a song (that has lyrics and potentially chords), the first child card (in the 2nd column) for each song respectively must have textual content written in a certain way to identify it as a song to be parsed via a song parser. Any subsequent sibling cards after the first child will be assumed to use the same parser so you only need to identify the first child card with the associated parser. This typically involves using the backtick character 3 times on the first line (and potentially last line) of the card text to identify a song to be parsed.  (Note: backtick character is the `~` tilde key typically found to the left of the number row key `1` on the keyboard)
 
 #### Regular chord sheets (enclosed fixed-width preview)
 
@@ -77,7 +77,7 @@ Currently, ChordPro (https://www.chordpro.org/) is the recommended format to use
 
 ## Header information for songs
 
-As stated, you can define (at first column root cards) custom key signatures and custom capo directives based on ChordPro format, or extra metadata to overwrite the song's existing metadata or account for missing metadata in certain songs due to the nature of the format of the song lyrics being written with. These are identified as Chordpro body of texts containing ONLY metadata (no comments, no chords, no lyrics).
+As stated, you can define (at first column root cards) a general title in plain text and custom key signatures and custom capo directives based on  ChordPro format, or extra metadata to overwrite the song's existing metadata or account for missing metadata in certain songs due to the nature of the format of the song lyrics being written with. These are identified as Chordpro body of texts containing ONLY metadata (no comments, no chords, no lyrics) enclosed by plain triple backticks lines (doesn't need to be labelled `cp`).
 
 Example 1: you to prepare your own preferred custom Key signature (which you can use to direct Ginkstep to automatically prepare a default transposed version of a song written in a given key to your own default preferred key) for a given session. (Transpose to `Eb` as default key over a song written in key of `B`)
 
@@ -88,7 +88,7 @@ Example 2: You can remove the `X` on the key to define a `{key:` metadata inform
 
 ![image](https://user-images.githubusercontent.com/190195/109254894-e8d3fb00-782d-11eb-8e4d-f29f56591574.png)
 
-As with both examples above, *after* defining metadata-only content, additional ChordPro bodies of texts can be used for defining custom (lyricless) intros and such  for root header slides during the slideshow. The song key for such intro body of texts can be written in a key different from the song's main key itself, but by default will use the song's defined prepared key.
+As with both examples above, *after* defining metadata-only content, additional ChordPro portions of texts can be used for defining custom (lyricless) intros and such  for root header slides during the slideshow. The song key for such intro body of texts can be written in a key different from the song's main key itself, but by default will use the song's defined prepared key if no key signature is defined for a given header ChordPro song portion.
 
 ## Modulation and Capo changes
 
