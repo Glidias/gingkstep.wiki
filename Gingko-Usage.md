@@ -1,6 +1,6 @@
 ## About GingkoApp
 
-GingkoApp is a separate 3rd-party account service to manage tree-like documents (not managed by me). Currently, this is an interim solution at the moment and the intention is to develop a similar program later on with built-in song editing/previewing functions and user account storage. It's using a rather old legacy version of the application that is no longer maintained (and may have some small leftover bugs) but has the current capability to publicly quickly publish a given URL, which can be read by the Gingkstep application to open a "tree" of documents in which the songs can be loaded.
+GingkoApp is a separate 3rd-party account service to manage tree-like documents (not managed by me). Currently, this is an interim solution at the moment and the intention is to develop a similar program later on with built-in song editing/previewing functions and user account storage. It's using a rather old legacy version of the application that is no longer maintained to my knowledge (and may have some small leftover bugs) but has the current capability to publicly quickly publish a given URL, which can be read by the Gingkstep application to open a "tree" of documents in which the songs can be loaded.
 
 ## Publishing
 
