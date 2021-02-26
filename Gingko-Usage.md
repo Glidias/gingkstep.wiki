@@ -73,7 +73,7 @@ To determine whether a Gingko card is a song (that has lyrics and potentially ch
     Let it [Am]be, let it [C/G]be, let it [F]be, let it [C]be
     [C]Whisper words of [G]wisdom, let it [F]be [C/E] [Dm] [C]
 
-Currently, ChordPro is the recommended format to use, especially for songs that don't have chords (ie. you only want lyrics). It is also used as the default parser for Gingko root cards (on the first column) for enclosing triple backticks zones, when it comes to determining extra parent metadata information to overwrite an song's existing metadata. 
+Currently, ChordPro (https://www.chordpro.org/) is the recommended format to use, especially for songs that don't have chords (ie. you only want lyrics). It is also used as the default parser for Gingko root cards (on the first column) for enclosing triple backticks zones, when it comes to determining extra parent metadata information to overwrite an song's existing metadata. 
 
 ## Header information for songs
 
