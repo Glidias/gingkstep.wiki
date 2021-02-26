@@ -18,7 +18,7 @@ ___________________
 - Current chord notation formats supported for processing and display are: Letter, Roman, and Nashville based chords. (eg. Major: `Bb`, `bVII`, `b7`,  or Minor: `Bbm`, `bvii`, `b7m` ). As far as notation is concerned, these can be mixed and matched within the same song with no restrictions.
    - [ ] (note: multiple (double/triple) flats/sharps not supported at the moment!).
 - Modulation (key changes) within the same song.
-- [ ] TO be done: Default hot-key setups for slide navigations and potential link-up to foot pedals.
+- [ ] To be done: Default hot-key setups for slide navigations to potentially support link-up to foot pedals with keyboard bindings.
 
 # Phase 2 Roadmap (future considerations)
 
