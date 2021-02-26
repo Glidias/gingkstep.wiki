@@ -4,7 +4,7 @@
 
 ![image](https://user-images.githubusercontent.com/190195/109257171-87faf180-7832-11eb-8b7f-72a5c61a643c.png)
 
-Click Load to attempt to load a tree and view slides in the Slides Overview screen
+Click Load to attempt to load a Gingko tree and view slides in the Slides Overview screen
 
 ## Slides Overview Screen
 
