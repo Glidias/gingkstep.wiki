@@ -1,6 +1,6 @@
 Gingkstep is a simple working proof of concept website/ potential-app meant to deliver content of information or songs with lyrics/chords split up into individual slides that can be easily connected via Kahoot!-like sessions (joining via a simple Session ID Pin) to synchronize slide presentation viewing across devices. 
 
-How to links:
+### How to links:
 
 https://github.com/Glidias/gingkstep/wiki/Gingkstep-Usage
 
