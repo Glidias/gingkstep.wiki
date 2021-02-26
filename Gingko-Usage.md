@@ -100,7 +100,7 @@ Example: Penny Lane song which is written in multiple cards that supports modula
 
 ## Extra parser parameters for song parsers
 
-Parameters are split by hyphen characters (ie. minus `-` ) to signify different parameters beyond the first parameter (which is always used to indicate a particular song parser, if any).
+Parameters are split by hyphen characters (ie. minus `-` ) to signify different parameters beyond the first parameter (first parameter is always used to indicate a particular song parser, if any).
 
 ### `join` into single slide
 
