@@ -6,6 +6,8 @@
 
 Click Load to attempt to load a Gingko tree and view slides in the Slides Overview screen
 
+As of now , to return back to the start screen, you have to manually refresh the browser which will disconnect any currently active session.
+
 ## Slides Overview Screen
 
 ![image](https://user-images.githubusercontent.com/190195/109265476-96043e80-7841-11eb-98db-bf6eb0d440f3.png)
