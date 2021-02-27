@@ -13,7 +13,7 @@ Below are the following key combinations and resulting commands available (wip, 
 - ~[Middle|Right] = 'nextSong'~
 - ~[Left|Middle] = 'prevSong'~
 - ~[Middle] = 'select'~
-- ~[Left|Right] = 'cancel'
+- ~[Left|Right] = 'cancel'~
 - ~[Left|Middle|Right] = 'cancel'~
 
 
