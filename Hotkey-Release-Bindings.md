@@ -20,4 +20,4 @@ _____________
 
 ## Disabling default arrow keys
 
-If you wish to to disable arrow key controls for the entire slideshow and only rely on Hotkey release bindings, add a `&noarrows`  query string to the given URL request for the website. (eg. `http://localhost:8080/?s=g1zdt6&noarrows`)
+If you wish to to disable arrow key controls for the entire slideshow and only rely on Hotkey release bindings, add a `&noarrows`  query string to the given URL request for the website. (eg. `http://localhost:8080/?s=g1zdt6&noarrows`) to start up the application with no arrow keys to be initialised.
