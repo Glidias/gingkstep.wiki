@@ -16,4 +16,8 @@ Below are the following key combinations and resulting commands available (wip, 
 - ~[Left|Right] = 'cancel'~
 - ~[Left|Middle|Right] = 'cancel'~
 
+_____________
 
+## Disabling default arrow keys
+
+If you wish to to disable arrow key controls for the entire slideshow and only rely on Hotkey release bindings, add a `&noarrows`  query string to the given URL request for the website. (eg. `http://localhost:8080/?s=g1zdt6&noarrows`)
