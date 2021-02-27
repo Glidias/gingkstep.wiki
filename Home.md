@@ -19,3 +19,5 @@ ___________________
    - [ ] (note: multiple (double/triple) flats/sharps not supported at the moment!). See link https://github.com/Glidias/gingkstep/wiki/%5BTECH%5D-Keys-and-Enharmony#current-limitations for more information.
 - Modulation (key changes) within the same song.
 - Default keyboard input hot-key setups for slide navigations to support possible link-up to foot pedals.
+
+Roadmap of what to be considered next: https://github.com/Glidias/gingkstep/wiki/Roadmap
