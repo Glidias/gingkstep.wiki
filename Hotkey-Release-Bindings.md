@@ -4,11 +4,11 @@ There are 3 specific keyboard buttons being hardcoded to be tracked (for a combi
 - Space (Middle Key)
 - Ctrl (Right Key)
 
-And below are the following key combinations and resulting commands available.
+And below are the following key combinations and intended resulting commands available.
 
 - [Left] = 'prevStep': Will go to previous slide in entire slideshow.
 - [Right] = 'nextStep' Will go to next slide in entire slideshow.
 - ~[Middle|Right] = 'nextSong'~
 - ~[Left|Right] = 'prevSong'~
-- [1|2|4] = 'cancel' Do nothing/cancel.
+- [Left|Middle|Right] = 'cancel' Do nothing/cancel.
 - ~[2] = 'select'~
