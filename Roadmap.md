@@ -8,7 +8,7 @@ General approach beyond Phase 1 is to avoid a single monolithic application with
 - Markato format 
    - Blog post: https://julianrosenblum.medium.com/markato-what-online-chord-charts-should-be-a431cb246057
    - Github link: https://github.com/jsrmath/markato
-   - Sample app: https://markato.studio/
+   - Sample app: https://markato.studio/ (also includes midi playback of chords)
    - Frankly, this is a very dated but somewhat underrated format that could serve as an alternative (but very readable, imo) form of lyric/chord notation. (particularly with syntax support for defining alternative chord variations).
    - To be exportable to Chord pro or other (Plain text) formats.
 - Instrument-specific chord charts diagrams with Chord-only/sheet display.
