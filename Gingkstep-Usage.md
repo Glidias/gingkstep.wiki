@@ -20,6 +20,8 @@ You can toggle between Slides Overview Screen and full screen Slideshow by click
 
 Caveat: To ensure keyboard controls work, you might need to tap on an on-screen slide element first in order to gain focus on a given slide in order to send keyboard events. 
 
+For other hotkey combination bindings, refer to https://github.com/Glidias/gingkstep/wiki/Hotkey-Release-Bindings
+
 The below button will return back the screen view to the currently "active" slide. Or use the `up` key-ward motion to do this.
 ![image](https://user-images.githubusercontent.com/190195/109266882-9e5d7900-7843-11eb-8085-c717f10d07ba.png)
 
