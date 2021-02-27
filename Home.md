@@ -20,10 +20,6 @@ ___________________
 - Modulation (key changes) within the same song.
 - Default keyboard input hot-key setups for slide navigations to support possible link-up to foot pedals.
 
-## Phase 1.5 Roadmap
-
-- Gingkstep: Better UX smooth scrolling options beyond stepping.
-
 # Phase 2 Roadmap (future considerations)
 
 General approach beyond Phase 1 is to avoid a single monolithic application with feature-creep, but to have separate modules (beyond Gingkstep's basic slideshow viewing utility) to be served online for any extra features/functions.
