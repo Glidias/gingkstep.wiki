@@ -12,8 +12,8 @@ Below are the following key combinations and resulting commands available (wip, 
 - [Right] = 'nextStep' Will go to next slide in entire slideshow.
 - ~[Middle|Right] = 'nextSong'~
 - ~[Left|Middle] = 'prevSong'~
-- [Left|Middle|Right] = 'cancel' Do nothing/cancel.
 - ~[Middle] = 'select'~
-- ~[Left|Right] = ''~
+- ~[Left|Right] = 'cancel'
+- ~[Left|Middle|Right] = 'cancel'~
 
 
