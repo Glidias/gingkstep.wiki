@@ -30,7 +30,7 @@ The button below  can be used to return the screen view back to the currently "a
 
 ![image](https://user-images.githubusercontent.com/190195/109267109-057b2d80-7844-11eb-9559-bef5cebfb76c.png)
 
-Options here are pretty self explanatory. Toggle `Show Chords?` to view any available chords and any local (client-side-only) transposition/capo options. You can locally transpose chord notations to a different key and it won't affect other users in a given hosted session. 
+Options here are pretty self explanatory. Toggle `Show Chords?` to view any available chords and any local (client-side-only) transposition/capo options. You can locally transpose chord notations to a different key and it won't affect other users in a given hosted session.  `Select Highlight` to brighten the active slide selection indicator.
 
 To host a session, click on `Host Session`. A session pin will be shown. You are now the host. Session can be joined in via the `Join Room` field in the start screen using the session pin.  Whenever the host activates a given slide step, other devices connected on the same session via `Join Room` will also to switch slides along with the host.
 
