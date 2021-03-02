@@ -51,4 +51,4 @@ Examples:
 `https://gingkstep.herokuapp.com/?s=g1zdt6`
 `https://gingkstep.herokuapp.com/?s=g1zdt6&autoload`
 
-where `?s={tree_id}` is used to set the respective default-entered tree id, and `&autoload` suffix can be used to automatically attempt to navigate into the Slide Overview upon loading the link.
+where `?s={tree_id}` is used to set the respective default-entered tree id, and `&autoload` suffix can be used to automatically attempt to navigate into the Slide Overview upon loading the link. Refer to https://github.com/Glidias/gingkstep/wiki/Query-String-Parameters for a full list of available startup parameters.
