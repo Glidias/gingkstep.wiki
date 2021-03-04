@@ -59,15 +59,14 @@ Bm: #
 
 ________________________________
 
-A disclaimer to take note of when it comes to preferences/conventions... everything below is subjected to change.
+A disclaimer to take note of when it comes to current preferences/conventions... everything below is subjected to change.
 
 ## Enharmonic symbol preferences for chord notes
-
 
 For roman/numeral notation chords, the enharmonic symbol preference of it is used instead . (eg. `bV` for preferred flat, `#4` for preferred sharp). For the convention of note letters in relation to a given key signature, the following conventions are used.
 
 - Diatonic notes follows the key signature's preferred enharmonic.
-- Non-diatonic notes run enharmonic symbols opposite of that (eg. a key signature of F major (1 flat on staff) will use G# for it's minor 3rd. 
+- Non-diatonic notes run enharmonic symbols opposite of that (eg. a key signature of F major (1 flat on staff) will use G# for it's minor 3rd.
 
 ## Enharmonic preferences/conventions during modulation over transposed keys
 
