@@ -17,6 +17,6 @@ eg.
 
 eg. 
 - http://gingkstep.herokuapp.com/print?s=g1zdt6&showchords
-- http://gingkstep.herokuapp.com/print?s=g1zdt6&showchords&song=3
-- http://gingkstep.herokuapp.com/print?s=g1zdt6&song=3
+- http://gingkstep.herokuapp.com/print?s=g1zdt6&showchords&song=2
+- http://gingkstep.herokuapp.com/print?s=g1zdt6&song=2
 
