@@ -11,7 +11,11 @@ You can add the following query string parameters to show chords or use specific
 - `&nummode=2`: Show number mode for chords (2 - NASHVILLE)
 - `&song=1`: Use a number (song= 1, 2, or 3, etc.)  to filter indicate a single specific song (in order) to show only.
 
-eg. http://gingkstep.herokuapp.com/print?s=g1zdt6&showchords, http://gingkstep.herokuapp.com/print?s=g1zdt6&showchords&nummode=2
+eg. 
+- http://gingkstep.herokuapp.com/print?s=g1zdt6&showchords
+- http://gingkstep.herokuapp.com/print?s=g1zdt6&showchords&nummode=2
 
-eg. http://gingkstep.herokuapp.com/print?s=g1zdt6&showchords, http://gingkstep.herokuapp.com/print?s=g1zdt6&showchords&song=3
+eg. 
+- http://gingkstep.herokuapp.com/print?s=g1zdt6&showchords
+-  http://gingkstep.herokuapp.com/print?s=g1zdt6&showchords&song=3
 
