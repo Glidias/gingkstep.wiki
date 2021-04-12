@@ -3,8 +3,9 @@
 General approach beyond Phase 1 is to avoid a single monolithic application with feature-creep, but to have separate modules (beyond Gingkstep's basic slideshow viewing utility) to be served online for any extra features/functions.
 
 - Customizable hot-keys bindings for Gingkstep's Slide Overview/Slideshow slide navigations saved to device local storage
-- Inhouse card/slide song editor
-- Printable format viewer
+- [ ] Inhouse card content editor
+  - [ ] Inhouse slide song editor
+- [X] Printable format viewer
 - Markato format 
    - Blog post: https://julianrosenblum.medium.com/markato-what-online-chord-charts-should-be-a431cb246057
    - Github link: https://github.com/jsrmath/markato
