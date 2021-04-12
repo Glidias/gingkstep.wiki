@@ -6,7 +6,7 @@ General approach beyond Phase 1 is to avoid a single monolithic application with
 - [ ] Inhouse card content editor
   - Inhouse slide song editor
 - [X] Printable format viewer
-- Markato format 
+- Markato format support
    - Blog post: https://julianrosenblum.medium.com/markato-what-online-chord-charts-should-be-a431cb246057
    - Github link: https://github.com/jsrmath/markato
    - Sample app: https://markato.studio/ (also includes midi playback of chords)
