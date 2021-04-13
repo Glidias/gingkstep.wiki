@@ -78,12 +78,16 @@ Currently, when it comes to transposed main keys over songs originally  written 
 ### Differences in enharmonic representations (number of flats - number of sharps)
 
 ```
-C#/Db : -1
+C#/Db : -1*
 D#/Eb: -7
-F#/Gb: 0
+F#/Gb: 0*
 G#/Ab: -4
 A#/Bb: -8
+
+* Tolerated values within threshold of "1".
 ````
+
+
 
 ###
 
