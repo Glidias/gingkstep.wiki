@@ -4,7 +4,6 @@ General approach beyond Phase 1 is to avoid a single monolithic application with
 
 - Customizable hot-keys bindings for Gingkstep's Slide Overview/Slideshow slide navigations saved to device local storage
 - [ ] Inhouse card content viewer
-        - Inhouse card content viewer
    - Inhouse card content editor
      - Inhouse slide song editor
 - [X] Printable format viewer
